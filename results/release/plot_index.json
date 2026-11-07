@@ -73,7 +73,7 @@
     {
       "name": "integrated_gradients_consensus",
       "path": "figures/results/integrated_gradients_consensus.png",
-      "sha256": "62fe88c0209a942e259e99780a1c20ba53c7bc86d905747217755bf5ec0bcff9"
+      "sha256": "196502458eda00480cdb680ef4b05397e9c746c47254152829891f09084ba9c6"
     },
     {
       "name": "integrated_gradients_top_sensors",

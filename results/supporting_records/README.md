@@ -15,6 +15,19 @@ Supporting tables, data and analysis scripts for the benchmark snapshot
 | Figure inputs and plotting scripts | [figure_generation.json](figure_generation.json), [render_selected_figures.py](render_selected_figures.py), [ig_overlap_figure.json](ig_overlap_figure.json), [render_ig_overlap.py](render_ig_overlap.py) |
 | Array and checkpoint calculations | [calibration_boundary_sensitivity.py](calibration_boundary_sensitivity.py), [check_checkpoint_states.py](check_checkpoint_states.py) |
 
+The Integrated Gradients [overlap figure](../../figures/results/integrated_gradients_consensus.png)
+uses aligned sensor columns for the inclusion counts and model-membership matrix.
+Its plotting record preserves all 20 sensor identifiers, counts and 140 membership cells.
+
+## Result Locations
+
+Complete bootstrap comparisons are in
+[`results/task1_point_forecasting`](../task1_point_forecasting), in the
+`block_bootstrap_reconciled_*` CSV and JSON files. Cohort-saliency measurements
+are in [`ranking_provenance.json`](../task3_explainability/ranking_provenance.json).
+Input-noise response records are in
+[`jaccard_stability`](../task3_explainability/jaccard_stability).
+
 ## Measurement Scope
 
 Table S1 reports target-MAE changes on epoch-100 checkpoints, with a clean

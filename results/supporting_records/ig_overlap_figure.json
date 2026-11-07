@@ -1,7 +1,7 @@
 {
-  "figure_path": "figures-final/figures/xai/xai5_ig_sensor_consensus.png",
-  "sha256": "16d4d67c8e89b781396f90da99d567ba3afdfbf4b077c383ea45503b4c985f33",
-  "previous_sha256": "32bde3f6d4164054ccb0e1a15544919d98b713314fa0d0727d2c8c18c4ab7d0b",
+  "figure_path": "figures/appendix/xai5_ig_sensor_consensus.png",
+  "sha256": "196502458eda00480cdb680ef4b05397e9c746c47254152829891f09084ba9c6",
+  "previous_sha256": "16d4d67c8e89b781396f90da99d567ba3afdfbf4b077c383ea45503b4c985f33",
   "source_archive_sha256": "d91ede7e7980e24225955b9cf489401f267248207aca36a1e10a65f2fae7c73c",
   "input_records": {
     "results/task3_explainability/integrated_gradients/D2STGNN_METR-LA_ig_results.json": "8d931d708e563ce31b02d03dcfb3966245863465ed9acdac0b168cfa2881d8d0",

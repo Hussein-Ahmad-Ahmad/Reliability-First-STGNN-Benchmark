@@ -118,6 +118,8 @@ def main():
     matrix = ig['membership_matrix']
     assert len(matrix) == 7 and all(len(row) == 20 for row in matrix)
     assert [sum(column) for column in zip(*matrix)] == ig['bar_counts']
+    assert sha(root / ig['figure_path']) == ig['sha256']
+    assert sha(root / 'figures/results/integrated_gradients_consensus.png') == ig['sha256']
 
     print(json.dumps({'status': 'passed', 'supporting_files': len(files),
                       'S1_cases': 10, 'S2_metric_reproduction_records': 117,
