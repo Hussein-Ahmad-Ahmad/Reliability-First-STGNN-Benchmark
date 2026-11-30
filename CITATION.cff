@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
-  If you use this benchmark or its artifacts, please cite the repository
-  release.
+  If you use this benchmark or its artifacts, please cite the paper below.
+  The software release metadata is also provided.
 title: >-
   Reliability-First STGNN Benchmark
 type: software
@@ -32,3 +32,27 @@ keywords:
 abstract: >-
   Code, compact results, provenance metadata, and verification tools for a
   reliability-first benchmark of spatio-temporal graph forecasting models.
+preferred-citation:
+  type: article
+  title: >-
+    Reliability-First Spatio-Temporal Graph Forecasting: A Survey and
+    Traffic-Domain Benchmark for Calibration, Robustness, and Explanation
+    Diagnostics
+  authors:
+    - family-names: Ahmad
+      given-names: Hussein Ahmad
+    - family-names: Mortazavi
+      given-names: Seyyed Kasra
+    - family-names: Benarbia
+      given-names: Taha
+    - family-names: Al Machot
+      given-names: Fadi
+    - family-names: Kyamakya
+      given-names: Kyandoghere
+  journal: IEEE Access
+  year: 2026
+  volume: "14"
+  start: "181314"
+  end: "181344"
+  doi: 10.1109/ACCESS.2026.3752584
+  url: https://doi.org/10.1109/ACCESS.2026.3752584

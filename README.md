@@ -56,3 +56,25 @@ Checks cover public-file integrity and compact-result consistency. Traffic train
 | Analysis utilities | [scripts/](scripts/) |
 | SHA-256 inventory | [ARTIFACT_MANIFEST.sha256](ARTIFACT_MANIFEST.sha256) |
 | License and citation | [MIT](LICENSE) · [CITATION.cff](CITATION.cff) |
+
+## Citation
+
+If you use this benchmark, please cite:
+
+H. A. Ahmad, S. K. Mortazavi, T. Benarbia, F. Al Machot, and K. Kyamakya, "Reliability-First Spatio-Temporal Graph Forecasting: A Survey and Traffic-Domain Benchmark for Calibration, Robustness, and Explanation Diagnostics," *IEEE Access*, vol. 14, pp. 181314-181344, 2026, doi: [10.1109/ACCESS.2026.3752584](https://doi.org/10.1109/ACCESS.2026.3752584).
+
+```bibtex
+@article{ahmad2026reliability,
+  author  = {Ahmad, Hussein Ahmad and Mortazavi, Seyyed Kasra and
+             Benarbia, Taha and Al Machot, Fadi and Kyamakya, Kyandoghere},
+  title   = {Reliability-First Spatio-Temporal Graph Forecasting: A Survey and
+             Traffic-Domain Benchmark for Calibration, Robustness, and
+             Explanation Diagnostics},
+  journal = {IEEE Access},
+  year    = {2026},
+  volume  = {14},
+  pages   = {181314--181344},
+  doi     = {10.1109/ACCESS.2026.3752584},
+  url     = {https://doi.org/10.1109/ACCESS.2026.3752584}
+}
+```
